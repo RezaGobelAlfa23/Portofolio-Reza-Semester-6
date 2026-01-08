@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Proyek</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<section class="judul-halaman fade-in">
+    <button id="btn-kembali_proyek">← Kembali</button>
+    <h1>PENGALAMAN PROYEK</h1>
+</section>
+
+<section class="project-container" id="proyek">
+
+    <div class="project-item fade-in">
+        <a href="/proyek1">
+            <h3>Perbandingan Klasifikasi Cuaca Kota Denpasar dengan Regresi Logistik Multinomial dan Analisis Diskriminan</h3>
+            <p>
+                Proyek ini membandingkan kinerja Regresi Logistik Multinomial (MLR) dan Analisis Diskriminan Linear (LDA)
+                untuk klasifikasi kondisi cuaca Kota Denpasar tahun 2019 ke dalam empat kategori: Clear, Clouds, Rain,
+                dan Thunderstorm.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek2">
+            <h3>NafasKu: Aplikasi Cerdas untuk Pemantauan Kualitas Udara & Prediksi Serangan Asma Berbasis AI</h3>
+            <p>
+                NafasKu adalah aplikasi berbasis kecerdasan buatan yang membantu penderita asma memantau kualitas udara
+                secara real-time serta memberikan peringatan dini terhadap potensi serangan asma.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek3">
+            <h3>Forecasting Kualitas Udara untuk Prediksi ISPU di Kota Jakarta</h3>
+            <p>
+                Proyek ini mengimplementasikan konsep Data Mining untuk melakukan prediksi Indeks Standar Pencemar Udara
+                (ISPU) di Kota Jakarta guna mendukung pengambilan kebijakan berbasis data.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek4">
+            <h3>Covid-19 Visualization untuk Literasi Digital</h3>
+            <p>
+                Dashboard interaktif menggunakan Looker Studio yang menampilkan jumlah kasus, tingkat kesembuhan,
+                tingkat kematian, serta tren persebaran Covid-19.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek5">
+            <h3>DairyMoo: Optimasi Restocking Produk Susu dengan Dynamic Programming</h3>
+            <p>
+                Sistem berbasis algoritma Dynamic Programming untuk mengoptimalkan restocking produk susu agar
+                ketersediaan stok tetap terjaga tanpa penumpukan berlebih.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek6">
+            <h3>Penerapan Data Warehouse untuk Analisis Kasus dan Kematian COVID-19 di AS</h3>
+            <p>
+                Sistem Data Warehouse yang mengintegrasikan data Covid-19 dari berbagai sumber untuk analisis historis
+                dan pelaporan yang konsisten.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek7">
+            <h3>Sistem Verifikasi Tanda Tangan Menggunakan ANN</h3>
+            <p>
+                Sistem verifikasi tanda tangan digital berbasis Artificial Neural Network dengan dukungan pengolahan
+                citra digital untuk meningkatkan akurasi.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek8">
+            <h3>PrediStrok: Klasifikasi Risiko Stroke Menggunakan MLP</h3>
+            <p>
+                Sistem klasifikasi risiko stroke berdasarkan atribut kesehatan dan gaya hidup menggunakan algoritma
+                Multi Layer Perceptron.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek9">
+            <h3>SirenSignal: Analisis Arti Sirene Ambulans Menggunakan MFCC & KNN</h3>
+            <p>
+                Sistem pengenalan arti sirene ambulans berbasis pengolahan sinyal digital dengan ekstraksi fitur MFCC
+                dan klasifikasi KNN.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek10">
+            <h3>Sistem Basis Data Pembelian dan Langganan E-Book</h3>
+            <p>
+                Perancangan sistem basis data untuk mengelola pengguna, katalog e-book, transaksi pembelian, dan paket
+                langganan.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek11">
+            <h3>Sistem Rekomendasi Restoran Berbasis Clustering</h3>
+            <p>
+                Sistem rekomendasi restoran yang memanfaatkan analisis ulasan dan rating pelanggan menggunakan metode
+                clustering.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek12">
+            <h3>SiCepet: Optimasi Jalur Amazon Scout Robot dengan Uniform Cost Search</h3>
+            <p>
+                Optimasi jalur pengantaran paket di Kota Semarang menggunakan algoritma Uniform Cost Search untuk
+                meminimalkan jarak dan waktu tempuh.
+            </p>
+        </a>
+    </div>
+
+    <div class="project-item fade-in">
+        <a href="/proyek13">
+            <h3>Atlas Shoes Care: Sistem Layanan Cuci Sepatu Berbasis Queue</h3>
+            <p>
+                Sistem layanan cuci sepatu dengan penyortiran pesanan menggunakan struktur data Queue dan algoritma
+                Counting Sort.
+            </p>
+        </a>
+    </div>
+
+</section>
+
+
+</body>
+<script>
+const btnKembali = document.getElementById('btn-kembali_proyek');
+btnKembali.addEventListener('click', () => {
+    window.history.back();
+});
+</script>
+</html>

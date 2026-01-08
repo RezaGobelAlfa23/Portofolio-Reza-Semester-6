@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pengalaman Magang</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<section class="pengalaman-magang">
+    <button id="btn-kembali_magang">← Kembali</button>
+    <h1>PENGALAMAN MAGANG</h1>
+    <h2>Social Economic Accelerator Lab X Dinas Komunikasi & Informatika Jawa Timur</h2>
+    <div class="jabatan">Data Scientist - 2025</div>
+
+    <!-- Foto Magang -->
+    <div class="foto-magang">
+        <img src="{{ url_for('static', filename='Foto Magang 1.jpeg') }}" alt="Foto Magang 1">
+        <img src="{{ url_for('static', filename='Sertifikat SEAL Porto.png') }}" alt="Foto Magang 2">
+    </div>
+
+    <!-- Ringkasan Magang -->
+    <section class="ringkasan">
+        <h2>Ringkasan Magang</h2>
+        <p>
+            Social Economic Accelerator Lab (SEAL) merupakan bagian dari Kawasan Ekonomi Khusus (KEK) Singhasari, yaitu KEK digital pertama di Indonesia yang 
+            berlokasi di Jawa Timur. KEK Singhasari sendiri adalah KEK ke-13 di Indonesia yang menempatkan fokus pada sektor pariwisata dan teknologi digital.
+            Social Economic Accelerator Lab (SEAL) dipilih sebagai lokasi magang karena perannya yang strategis dalam mendukung riset, inovasi, serta 
+            pengembangan solusi berbasis data. Program magang ini berlangsung selama lima bulan, terhitung sejak 4 Agustus 2025 hingga 31 Desember 2025. 
+            Seluruh kegiatan magang dilaksanakan melalui Social Economic Accelerator Lab (SEAL) dengan penempatan di 
+            Dinas Komunikasi dan Informatika Provinsi Jawa Timur yang berlokasi di Surabaya, Jawa Timur. Selama pelaksanaan magang di Diskominfo Provinsi Jawa Timur, 
+            saya menjalankan peran sebagai Data Scientist yang berfokus pada pengumpulan, eksplorasi, dan pembersihan data untuk mengidentifikasi pola dan menghasilkan insight yang relevan dengan kebutuhan instansi.
+            Pada tahap penyelesaian akhir proyek, peran berkembang menjadi Machine Learning Engineer, dengan tanggung jawab pada proses implementasi model machine learning, evaluasi performa model, serta integrasi hasil 
+            pemodelan ke dalam alur sistem sebagai solusi berbasis data yang siap digunakan.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Daftar Tugas -->
+    <section class="daftar-tugas">
+        <h2>Daftar Tugas</h2>
+        <ul>
+            <li>
+                <strong>Web Scraping dan Otomatisasi ETL data BPS </strong><br>
+                Melakukan pengambilan data BPS pada kategori pemerintahan dan industri melalui teknik web scraping, termasuk parsing data berformat JSON, serta mengotomatisasi proses Extract, Transform, Load (ETL) menggunakan Airflow. 
+            </li>
+            <li>
+                <strong>Dukungan penyajian data dalam Metabase </strong><br>
+                Menyiapkan data hasil proses ETL agar siap digunakan dalam dashboard Metabase, serta melakukan pengecekan kesesuaian antara data yang 
+                dihasilkan dengan hasil visualisasi yang ditampilkan oleh Tim Data Analyst.
+            </li>
+            <li>
+                <strong>Intergasi Data ke Dataset</strong><br>
+                Melakukan integrasi data hasil generate ke dalam dataset internal mitra dengan memperhatikan ketentuan dan standar pengelolaan data yang berlaku.
+        </ul>
+    </section>
+
+    <hr>
+
+        <!-- Proyek Berdampak -->
+    <section class="proyek-berdampak">
+        <h2>Proyek Berdampak</h2>
+
+        <div class="item">
+            <h3>
+                Otomatisasi Pipeline ETL Data BPS Berbasis Airflow 
+                dengan Validasi Dashboard Analitik dan Cleansing 
+                Berbasis Machine Learning
+            </h3>
+
+            <p>
+                Proyek ini berfokus pada otomasi pengolahan dan penyajian data
+                Badan Pusat Statistik (BPS) yang sebelumnya dilakukan secara manual
+                oleh tim data Diskominfo Provinsi Jawa Timur. Implementasi web
+                scraping digunakan untuk mengambil data dari sumber resmi secara
+                otomatis, sementara proses Extract, Transform, Load (ETL)
+                dijalankan menggunakan Apache Airflow untuk memastikan data
+                tersimpan secara terstruktur dan terjadwal. Data yang telah diproses divisualisasikan melalui dashboard
+                analitik berbasis Metabase, sehingga memudahkan tim dalam
+                memantau, menganalisis, dan mengambil keputusan berbasis data.
+                Selain itu, proyek ini menerapkan otomatisasi data cleansing
+                menggunakan pendekatan machine learning untuk mendeteksi serta
+                memperbaiki kesalahan dan inkonsistensi data.  Dengan pendekatan tersebut, proses pengelolaan data menjadi lebih
+                cepat, akurat, dan konsisten, sekaligus meningkatkan efisiensi
+                kerja tim data mitra.
+            </p>
+        <!-- Tahapan Proyek -->
+        <div class="tahapan-proyek">
+            <h4>Tahapan Pelaksanaan Proyek</h4>
+
+            <div class="alur">
+                <div class="step">
+                    <span>1</span>
+                    <p>Pengambilan Data<br>(Web Scraping)</p>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    <span>2</span>
+                    <p>Input Data<br>ke Dataset</p>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    <span>3</span>
+                    <p>Proses Pembuatan<br>Data Terbaru</p>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    <span>4</span>
+                    <p>Exploratory Data<br>Analysis (EDA)</p>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    <span>5</span>
+                    <p>Pembersihan Data &<br>Implementasi Model</p>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    <span>6</span>
+                    <p>Evaluasi &<br>Hasil</p>
+                </div>
+            </div>
+        <!-- Manfaat Proyek -->
+        <section class="manfaat-proyek">
+            <h4>Manfaat Proyek</h4>
+
+            <div class="manfaat-list">
+                <div class="manfaat-item">
+                    <span class="ikon">⚙️</span>
+                    <p>
+                        Meningkatkan efisiensi dan konsistensi pengolahan data BPS melalui
+                        otomatisasi pipeline ETL berbasis Airflow, sehingga proses ekstraksi,
+                        transformasi, dan pemuatan data dapat berjalan terjadwal, terstandar,
+                        dan minim intervensi manual.
+                    </p>
+                </div>
+
+                <div class="manfaat-item">
+                    <span class="ikon">📊</span>
+                    <p>
+                        Mendukung pengambilan keputusan berbasis data yang lebih cepat dan
+                        akurat melalui dashboard analitik yang tervalidasi, memungkinkan
+                        pemantauan kualitas data, tren statistik, serta hasil analisis
+                        secara real-time dan mudah dipahami oleh pemangku kepentingan.
+                    </p>
+                </div>
+
+                <div class="manfaat-item">
+                    <span class="ikon">🧠</span>
+                    <p>
+                        Meningkatkan kualitas dan keandalan data statistik dengan penerapan
+                        data cleansing berbasis machine learning yang mampu mendeteksi serta
+                        memperbaiki anomali, inkonsistensi format, dan kesalahan data secara
+                        lebih adaptif dibandingkan metode pembersihan konvensional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Galeri Magang -->
+    <section class="galeri-magang">
+        <h4>Galeri Kegiatan Magang</h4>
+
+        <div class="grid-galeri-magang">
+            <div class="galeri-item">
+                <img src="{{ url_for('static', filename='Magang 1.png') }}" alt="Koordinasi Tim Data">
+                <p>Proses pengambilan data statistik BPS melalui web scraping.</p>
+            </div>
+
+            <div class="galeri-item">
+                <img src="{{ url_for('static', filename='Magang 3.png') }}" alt="Proses Web Scraping">
+                <p>Exploratory Data Analysis (EDA) untuk memahami pola dan anomali data.</p>
+            </div>
+
+            <div class="galeri-item">
+                <img src="{{ url_for('static', filename='Magang 2.png') }}" alt="Pipeline ETL Airflow">
+                <p>Proses Evaluasi Pemodelan Machine Learning</p>
+            </div>
+
+            <div class="galeri-item">
+                <img src="{{ url_for('static', filename='Magang 4.jpeg') }}" alt="EDA Data">
+                <p>Tim Proyek Data Scienntist</p>
+            </div>
+
+            <div class="galeri-item">
+                <img src="{{ url_for('static', filename='Magang 5.jpg') }}" alt="Dashboard Metabase">
+                <p>Dokumentasi Onsite Magang</p>
+            </div>
+
+            <div class="galeri-item">
+                <img src="{{ url_for('static', filename='Magang 7.png') }}" alt="Presentasi Proyek">
+                <p>Koordinasi dan diskusi teknis bersama tim data Diskominfo Jawa Timur.</p>
+            </div>
+        </div>
+    </section>
+
+
+</section>
+
+</body>
+
+<script>
+const btnKembali = document.getElementById('btn-kembali_magang');
+btnKembali.addEventListener('click', () => {
+    window.history.back();
+});
+</script>
+
+</html>

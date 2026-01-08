@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pengalaman Organisasi & Sertifikat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<section class="pengalaman fade-in" id="organisasi">
+    <button id="btn-kembali">← Kembali</button>
+    <h2>PENGALAMAN ORGANISASI & SERTIFIKAT</h2>
+
+    <!-- GALERI SERTIFIKAT -->
+    <div class="galeri-sertifikat">
+        <img src="{{ url_for('static', filename='rrc.jpg') }}" alt="Sertifikat Rengganis Robotic Club">
+        <img src="{{ url_for('static', filename='hpmig.png') }}" alt="Sertifikat HPMIG">
+        <img src="{{ url_for('static', filename='dimasti.png') }}" alt="Sertifikat DIMAS-TI AMLI 2024">
+        <img src="{{ url_for('static', filename='senada.png') }}" alt="Sertifikat Seminar Nasional Sains Data">
+        <img src="{{ url_for('static', filename='aws.png') }}" alt="Sertifikat AWS Training">
+        <img src="{{ url_for('static', filename='decoding.png') }}" alt="Sertifikat Diskusi Penelitian">
+    </div>
+
+    <div id="overlay-sertifikat">
+        <span id="closeBtn-sertifikat">&times;</span>
+        <img src="" alt="Preview Sertifikat">
+    </div>
+
+    <!-- PENGALAMAN ORGANISASI -->
+    <div class="list-pengalaman">
+        <ul>
+            <li>🤖 <strong>Rengganis Robotic Club (2025)</strong> — Anggota Divisi Humas</li>
+            <li>🎓 <strong>Himpunan Pelajar Mahasiswa Indonesia Gorontalo (HPMIG)</strong> — Kepala Divisi KOMINFO</li>
+            <li>🏅 <strong>DIMAS-TI AMLI 2024</strong> — Medali Emas, Inovasi Media Pembelajaran Digital</li>
+            <li>🎤 <strong>Seminar Nasional Sains Data 2025</strong> — Presenter, UPN Veteran Jawa Timur</li>
+            <li>☁️ <strong>AWS Training and Certification</strong> — Peserta Pelatihan Cloud Computing</li>
+            <li>🧩 <strong>Diskusi Penelitian Simulation Theory</strong> — Peserta, Universitas Indonesia</li>
+        </ul>
+    </div>
+
+
+    <hr class="garis-pemisah">
+
+    <!-- SERTIFIKAT LAINNYA -->
+    <section class="sertifikat-lainnya fade-in">
+        <h3>Sertifikat & Pengalaman Lainnya</h3>
+        <ul>
+            <li>🧩 <strong>Dataquest 4.0 Objective Quest HIMATESDA UNAIR (2025)</strong> — Peserta</li>
+            <li>🤖 <strong>Technobot Training Hub RRC (2025)</strong> — Sie PDD & Humas</li>
+            <li>📸 <strong>Orientasi Keluarga MIPA UNESA (2025)</strong> — Sie Dokumentasi & Branding</li>
+            <li>🎯 <strong>Reloud Sains Data (2024)</strong> — Sie Akomodasi & Keamanan</li>
+            <li>💼 <strong>Business Plan Competition HIMASADA UNESA (2024)</strong> — Peserta</li>
+            <li>🎤 <strong>Training Public Speaking FESt (2024)</strong> — Peserta</li>
+            <li>📝 <strong>Workshop Penulisan Artikel Ilmiah  BEM FMIPA UNESA (2023)</strong> — Peserta</li>
+            <li>📝 <strong>Seminar Nasional Kebangsaan  FEB UNESA (2023)</strong> — Peserta</li>
+        </ul>
+    </section>
+
+
+</section>
+
+</body>
+
+<script>
+const overlay = document.getElementById('overlay-sertifikat');
+const overlayImg = overlay.querySelector('img');
+const closeBtn = document.getElementById('closeBtn-sertifikat');
+
+document.querySelectorAll('.galeri-sertifikat img').forEach(img => {
+    img.addEventListener('click', () => {
+        overlayImg.src = img.src;
+        overlayImg.alt = img.alt;
+        overlay.classList.add('show');
+    });
+});
+
+closeBtn.addEventListener('click', () => {
+    overlay.classList.remove('show');
+});
+
+overlay.addEventListener('click', (e) => {
+    if(e.target === overlay) {
+        overlay.classList.remove('show');
+    }
+});
+
+const btnKembali = document.getElementById('btn-kembali');
+btnKembali.addEventListener('click', () => {
+    window.history.back();
+});
+
+
+</script>
+
+</html>

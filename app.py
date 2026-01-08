@@ -179,6 +179,25 @@ data = {
 def index():
     return render_template('index.html', semua_proyek=data)
 
+@app.route('/magang')
+def magang():
+    return render_template('magang.html', active_page='magang')
+
+
+@app.route('/proyek')
+def proyek():
+    return render_template(
+        'proyek.html',
+        semua_proyek=data,
+        active_page='proyek'
+    )
+
+
+@app.route('/organisasi')
+def organisasi():
+    return render_template('organisasi.html', active_page='organisasi')
+
+
 @app.route('/proyek<int:nomor>')
 def detail_proyek(nomor):
     proyek = data.get(nomor)
